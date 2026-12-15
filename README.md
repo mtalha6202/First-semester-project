@@ -1,0 +1,1 @@
+**Signal Sense** is an animated traffic control game where players manage traffic at a busy road intersection. Players decide which road gets the green light to keep vehicles moving and prevent traffic jams. The game makes learning about traffic management fun and interactive.
